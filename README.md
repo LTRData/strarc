@@ -4,6 +4,10 @@ A Windows command-line backup and restore tool that streams files and their meta
 
 The source identifies the current version as **0.4.0**. The [strarc manual](strarc.txt) includes a current compatibility note followed by the historical **0.3.0g** manual from March 2015 and remains useful for options, backup strategies and historical limitations. Use `strarc -?` for the current command-line reference.
 
+strarc remains in practical use and should be treated as a maintained backup/restore utility, not as a legacy-only project. Historical manuals and build configurations do not establish a current Windows support matrix.
+
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Capabilities
 
 - Archive and restore file data, alternate data streams, security information, timestamps and attributes, subject to filesystem support and available privileges.
